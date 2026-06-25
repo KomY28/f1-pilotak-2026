@@ -1,0 +1,15 @@
+<div class="profil-kontener">
+    <div class="fejlec">
+        <img [src]="'/Assets/ProfilePic/' + pilot.avatar" [alt]="pilot.name" class="avatar-kep">
+        
+        <div class="nevkartya">
+            <h3>{{ pilot.name }}</h3>
+            <span class="csapat-cimke">{{ pilot.team }}</span>
+        </div>
+    </div>
+
+    <div class="bio-doboz">
+        <h4>A Pilótáról:</h4>
+        <p>{{ pilot.bio }}</p>
+    </div>
+</div>

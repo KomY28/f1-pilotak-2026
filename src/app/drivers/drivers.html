@@ -1,0 +1,27 @@
+<section id="f1-katalogus">
+    
+    <div class="bal-oldal-lista">
+        <h2>2026-os Pilóták</h2>
+        <ul>
+            @for (pilot of pilotak; track pilot.id) {
+                <li>
+                    <button (click)="kivalasztPilot(pilot)">
+                        {{ pilot.name }}
+                    </button>
+                </li>
+            }
+        </ul>
+    </div>
+
+    <div class="jobb-oldal-reszletek">
+        @if (kivalasztottPilot) {
+            
+            <app-drivers-info [pilot]="kivalasztottPilot"/>
+        } @else {
+            
+            <p>Kattints egy pilótára a bal oldalon a részletekért!</p>
+            
+        }
+    </div>
+
+</section>

@@ -1,0 +1,122 @@
+#f1-katalogus {
+  display: flex;
+  gap: 2rem;
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  align-items: flex-start; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.bal-oldal-lista {
+  flex: 0 0 300px; 
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+
+.jobb-oldal-reszletek {
+  flex: 1; 
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+}
+
+
+.bal-oldal-lista {
+  flex: 1; 
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.bal-oldal-lista h2 {
+  margin-top: 0;
+  color: #1a1a1a;
+  border-bottom: 3px solid #e10600; 
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.bal-oldal-lista ul {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+}
+
+.bal-oldal-lista li {
+  margin-bottom: 0.5rem;
+}
+
+
+.bal-oldal-lista button {
+  width: 100%;
+  text-align: left;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background-color: white;
+  color: #333;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out; 
+}
+
+
+.bal-oldal-lista button:hover {
+  background-color: #e10600; 
+  color: white;
+  border-color: #e10600;
+  transform: translateX(5px); 
+  box-shadow: 0 4px 8px rgba(225, 6, 0, 0.2);
+}
+
+
+.jobb-oldal-reszletek {
+  flex: 2; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+}
+
+
+.pilot-kartya {
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.4s ease-in-out; 
+}
+
+.pilot-kartya h3 {
+  font-size: 2rem;
+  color: #e10600;
+  margin-top: 0;
+}
+
+
+.jobb-oldal-reszletek p {
+  color: #888;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
